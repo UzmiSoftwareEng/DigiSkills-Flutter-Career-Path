@@ -14,7 +14,7 @@ void main() {
   for(int j = 1; j <= 12 ; j++){
     print(j);
   }
-  
+
   int x = 1;
   do{
     print(x);
