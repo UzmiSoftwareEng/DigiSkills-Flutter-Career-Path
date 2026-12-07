@@ -20,7 +20,7 @@ class Car{
       return name;
   }
 
-    void addFuel(int addedFuel){
+    void addFuel(double addedFuel){
     fuel = fuel + addedFuel;
 
   }
