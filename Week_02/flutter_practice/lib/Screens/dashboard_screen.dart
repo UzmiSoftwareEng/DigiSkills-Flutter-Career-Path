@@ -1,11 +1,18 @@
 import 'package:flutter/material.dart';
 
-class DashboardScreen extends StatelessWidget{
+class DashboardScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    return Container(
-      color: Colors.amber,
-      child: Center(child: Text("Uzma Mumtaz", style: TextStyle(color: Colors.black),)),
+    return Center(
+      child: Text("Uzma Mumtaz",
+        textAlign: TextAlign.center,
+        textDirection: TextDirection.ltr,
+        style: TextStyle(
+          fontWeight: FontWeight.bold,
+          color: Colors.black,
+          fontSize: 20,
+        ),
+      ),
     );
   }
 }
