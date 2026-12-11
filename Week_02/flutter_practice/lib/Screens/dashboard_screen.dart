@@ -15,7 +15,7 @@ class DashboardScreen extends StatelessWidget {
         decoration: BoxDecoration(
           border: Border.all(color: Colors.black, width: 2),
           color: Colors.amber,
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(50),
         ),
         child: Text(
           "Cake",
