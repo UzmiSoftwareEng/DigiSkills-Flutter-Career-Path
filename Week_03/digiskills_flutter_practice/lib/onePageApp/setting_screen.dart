@@ -1,11 +1,15 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-class HomeScreen extends StatefulWidget {
-  State<HomeScreen> createState() => HomeScreenState();
+class SettingScreen extends StatefulWidget {
+  String msg;
+
+  SettingScreen(this.msg);
+
+  State<SettingScreen> createState() => SettingScreenState();
 }
 
-class HomeScreenState extends State<HomeScreen> {
+class SettingScreenState extends State<SettingScreen> {
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -20,9 +24,19 @@ class HomeScreenState extends State<HomeScreen> {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(Icons.home, size: 60, color: Colors.white),
+          Icon(Icons.settings, size: 60, color: Colors.white),
+          SizedBox(height: 15,),
           Text(
-            'This is my home screen',
+            'This is my setting screen',
+            style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.bold,
+              color: Colors.white,
+            ),
+          ),
+          SizedBox(height: 15,),
+          Text(
+            '${widget.msg}',
             style: TextStyle(
               fontSize: 24,
               fontWeight: FontWeight.bold,
