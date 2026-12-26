@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="36109d06-aaac-468c-a677-f82f2bc921ca" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/screens/login_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/screens/login_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/screens/menu_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/screens/menu_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/screens/signUp_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/../Week_03/digiskills_flutter_practice/lib/screens/signUp_screen.dart" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="3O00H7rK0ZjrofgsdmEi1dYaEcc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="36109d06-aaac-468c-a677-f82f2bc921ca" name="Changes" comment="" />
+      <created>1798265088409</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798265088409</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

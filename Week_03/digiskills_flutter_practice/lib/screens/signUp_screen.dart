@@ -2,12 +2,12 @@ import 'package:digiskills_flutter_practice/screens/menu_screen.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
-class LoginScreen extends StatefulWidget {
+class SignUpScreen extends StatefulWidget {
   @override
-  State<LoginScreen> createState() => _LoginScreenState();
+  State<SignUpScreen> createState() => _SignUpScreenState();
 }
 
-class _LoginScreenState extends State<LoginScreen> {
+class _SignUpScreenState extends State<SignUpScreen> {
   TextEditingController userNameController = TextEditingController();
   TextEditingController phoneController = TextEditingController();
   TextEditingController cnicController = TextEditingController();
@@ -16,7 +16,8 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Login Page')),
+      resizeToAvoidBottomInset: false,
+      appBar: AppBar(title: Text('Sign Up Page')),
       body: Container(
         alignment: Alignment.center,
         decoration: BoxDecoration(
@@ -104,20 +105,12 @@ class _LoginScreenState extends State<LoginScreen> {
                 color: Colors.purple,
                 width: 70,
                 height: 50,
-                child: Text('Login', style: TextStyle(color: Colors.black)),
+                child: Center(child: Text('Sign Up', style: TextStyle(color: Colors.black))),
               ),
               onTap: () => loginPage(),
             ),
             SizedBox(height: 24),
             Text(errorMsg, style: TextStyle(color: Colors.red, fontSize: 25)),
-            SizedBox(height: 24),
-            InkWell(
-              child: Text('Sign Up'),
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => SignUpScreen()),
-              ),
-            ),
           ],
         ),
       ),
