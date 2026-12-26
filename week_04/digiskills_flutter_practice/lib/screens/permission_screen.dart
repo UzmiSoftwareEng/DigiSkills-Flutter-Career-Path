@@ -20,12 +20,57 @@ class _PermissionScreenState extends State<PermissionScreen> {
               onPressed: () => micPermission(),
               child: Text("Get Microphone Permission"),
             ),
+            SizedBox(height: 8,),
+            ElevatedButton(
+              onPressed: () => cameraPermission(),
+              child: Text("Get Camera Permission"),
+            ),
+            SizedBox(height: 8,),
+            ElevatedButton(
+              onPressed: () => locationPermission(),
+              child: Text("Get Location Permission"),
+            ),
           ],
         ),
       ),
     );
   }
-
+  void cameraPermission() async {
+    PermissionStatus status = await Permission.camera.status;
+    if (status.isGranted) {
+      AwesomeDialog(
+        context: context,
+        dialogType: DialogType.success,
+        animType: AnimType.rightSlide,
+        title: 'Permission',
+        desc: 'You Can use Camera',
+        btnCancelOnPress: () {},
+        btnOkOnPress: () {},
+      ).show();
+    }else if(status.isDenied){
+      status = await  Permission.camera.request();
+    }else if(status.isPermanentlyDenied){
+      await openAppSettings();
+    }
+  }
+  void locationPermission() async {
+    PermissionStatus status = await Permission.location.status;
+    if (status.isGranted) {
+      AwesomeDialog(
+        context: context,
+        dialogType: DialogType.success,
+        animType: AnimType.rightSlide,
+        title: 'Permission',
+        desc: 'You Can use location',
+        btnCancelOnPress: () {},
+        btnOkOnPress: () {},
+      ).show();
+    }else if(status.isDenied){
+      status = await  Permission.location.request();
+    }else if(status.isPermanentlyDenied){
+      await openAppSettings();
+    }
+  }
   void micPermission() async {
     PermissionStatus status = await Permission.microphone.status;
     if (status.isGranted) {
